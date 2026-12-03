@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:18:07Z",
+  "updatedAt": "2026-12-03T13:25:18Z",
   "total": 3049,
   "data": [
     {
@@ -87719,11 +87719,11 @@
       "price": 3014,
       "old_price": 0,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
           "id": "32",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -87751,11 +87751,11 @@
       "price": 3014,
       "old_price": 0,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
           "id": "32",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -87783,11 +87783,11 @@
       "price": 3014,
       "old_price": 0,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
           "id": "32",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -87815,11 +87815,11 @@
       "price": 3014,
       "old_price": 0,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
           "id": "32",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -87847,11 +87847,11 @@
       "price": 3014,
       "old_price": 0,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
           "id": "32",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
