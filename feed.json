@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T11:27:59Z",
+  "updatedAt": "2026-12-14T16:33:14Z",
   "total": 3098,
   "data": [
     {
@@ -87559,11 +87559,11 @@
       "price": 3014,
       "old_price": 0,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
           "id": "32",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -87591,11 +87591,11 @@
       "price": 3014,
       "old_price": 0,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
           "id": "32",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -87623,11 +87623,11 @@
       "price": 3014,
       "old_price": 0,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
           "id": "32",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -87655,11 +87655,11 @@
       "price": 3014,
       "old_price": 0,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
           "id": "32",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -87687,6 +87687,38 @@
       "price": 3014,
       "old_price": 0,
       "availability": true,
+      "stock": 0,
+      "warehouses": [
+        {
+          "id": "32",
+          "stock": 0
+        }
+      ],
+      "warranty_type": "merchant",
+      "warranty_period": 12,
+      "max_pay_in_parts": 7,
+      "delivery_methods": [
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        }
+      ],
+      "days_to_dispatch": 2,
+      "manufacture": null
+    },
+    {
+      "code": "20696tskА+30096tskА",
+      "price": 4167,
+      "old_price": 0,
+      "availability": true,
       "stock": 10,
       "warehouses": [
         {
@@ -87715,47 +87747,15 @@
       "manufacture": null
     },
     {
-      "code": "20696tskА+30096tskА",
-      "price": 4167,
-      "old_price": 0,
-      "availability": true,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "32",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "20696tskА+10595tskА",
       "price": 4797,
       "old_price": 0,
       "availability": true,
-      "stock": 0,
+      "stock": 10,
       "warehouses": [
         {
           "id": "32",
-          "stock": 0
+          "stock": 10
         }
       ],
       "warranty_type": "merchant",
@@ -87783,11 +87783,11 @@
       "price": 4797,
       "old_price": 0,
       "availability": true,
-      "stock": 0,
+      "stock": 10,
       "warehouses": [
         {
           "id": "32",
-          "stock": 0
+          "stock": 10
         }
       ],
       "warranty_type": "merchant",
@@ -87815,11 +87815,11 @@
       "price": 4797,
       "old_price": 0,
       "availability": true,
-      "stock": 0,
+      "stock": 10,
       "warehouses": [
         {
           "id": "32",
-          "stock": 0
+          "stock": 10
         }
       ],
       "warranty_type": "merchant",
@@ -87847,11 +87847,11 @@
       "price": 4797,
       "old_price": 0,
       "availability": true,
-      "stock": 0,
+      "stock": 10,
       "warehouses": [
         {
           "id": "32",
-          "stock": 0
+          "stock": 10
         }
       ],
       "warranty_type": "merchant",
