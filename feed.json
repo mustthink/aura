@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T11:59:26Z",
-  "total": 3213,
+  "updatedAt": "2026-12-22T14:21:38Z",
+  "total": 3151,
   "data": [
     {
       "code": "255Р 2/45",
@@ -1507,38 +1507,6 @@
       "manufacture": null
     },
     {
-      "code": "564321717",
-      "price": 1770,
-      "old_price": 3186,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "564321720",
       "price": 1770,
       "old_price": 3186,
@@ -2410,7 +2378,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -2794,7 +2762,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -3018,7 +2986,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -3082,7 +3050,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -3434,7 +3402,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -3498,7 +3466,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -3754,7 +3722,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -3786,7 +3754,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -3850,7 +3818,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -4010,7 +3978,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -4202,7 +4170,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -4298,7 +4266,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -4330,7 +4298,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -4362,7 +4330,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -4746,7 +4714,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -4810,7 +4778,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -4842,7 +4810,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -4874,7 +4842,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -4906,7 +4874,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -4938,7 +4906,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -4970,7 +4938,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -5002,7 +4970,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -5642,7 +5610,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -5830,38 +5798,6 @@
       "code": "6452_45",
       "price": 2870,
       "old_price": 5166,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "32",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "648lroz",
-      "price": 3210,
-      "old_price": 5778,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -6890,7 +6826,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -6954,7 +6890,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -7466,7 +7402,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -7498,7 +7434,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -8650,7 +8586,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -8682,7 +8618,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -8778,7 +8714,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -8810,7 +8746,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -9642,7 +9578,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -9674,7 +9610,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -10122,7 +10058,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -10154,7 +10090,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -10794,7 +10730,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -10826,7 +10762,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -10854,38 +10790,6 @@
       "code": "6176_45А",
       "price": 1920,
       "old_price": 3456,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "32",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "8062ecvАА",
-      "price": 3904,
-      "old_price": 7027.2,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -12739,38 +12643,6 @@
       "manufacture": null
     },
     {
-      "code": "Кл2Ф/2003",
-      "price": 3522,
-      "old_price": 6339.6,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "32",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "Кл2Ф/3002",
       "price": 3122,
       "old_price": 5619.6,
@@ -12870,38 +12742,6 @@
       "code": "Кл2Ф/3039",
       "price": 2222,
       "old_price": 3999.6,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "32",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "Кл2Ф/3041",
-      "price": 2622,
-      "old_price": 4719.6,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -13162,7 +13002,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -13194,40 +13034,8 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "6172_45А",
-      "price": 2750,
-      "old_price": 4950,
-      "availability": true,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -13258,7 +13066,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -13290,7 +13098,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -13322,7 +13130,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -13415,11 +13223,11 @@
       "price": 2564,
       "old_price": 4615.2,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
           "id": "95",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -13898,7 +13706,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -13930,7 +13738,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -13962,7 +13770,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -13994,7 +13802,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -14026,7 +13834,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -14058,7 +13866,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -14538,7 +14346,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -14570,7 +14378,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -14602,7 +14410,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -14634,7 +14442,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -14666,7 +14474,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -14698,7 +14506,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -15018,7 +14826,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -15050,7 +14858,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -15082,7 +14890,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -15114,7 +14922,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -15146,7 +14954,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -15178,7 +14986,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -15658,7 +15466,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -15690,7 +15498,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -15722,7 +15530,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -15754,7 +15562,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -15786,7 +15594,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -15818,7 +15626,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -17770,7 +17578,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -17802,7 +17610,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -17834,7 +17642,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -17866,7 +17674,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -17898,7 +17706,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -17930,7 +17738,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -18154,7 +17962,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -18186,7 +17994,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -18218,7 +18026,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -18250,7 +18058,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -18282,7 +18090,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -18314,7 +18122,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -19626,7 +19434,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -19658,7 +19466,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -19690,7 +19498,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -19722,7 +19530,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -19754,7 +19562,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -19786,7 +19594,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -20042,7 +19850,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -20074,7 +19882,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -20106,7 +19914,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -20138,7 +19946,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -20170,7 +19978,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -20202,7 +20010,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -21642,7 +21450,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -21674,7 +21482,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -21706,7 +21514,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -21738,7 +21546,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -21770,7 +21578,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -21802,7 +21610,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -22410,7 +22218,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -22442,7 +22250,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -22474,7 +22282,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -22506,7 +22314,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -22538,7 +22346,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -22570,7 +22378,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -25635,38 +25443,6 @@
       "manufacture": null
     },
     {
-      "code": "6123_4swА",
-      "price": 3748,
-      "old_price": 6746.4,
-      "availability": true,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "30186А",
       "price": 1901,
       "old_price": 3421.8,
@@ -25863,11 +25639,11 @@
       "price": 2100,
       "old_price": 3780,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
           "id": "95",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -26346,7 +26122,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -26378,7 +26154,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -26410,7 +26186,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -26442,7 +26218,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -26474,7 +26250,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -26506,7 +26282,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -26538,7 +26314,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -27050,7 +26826,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -27082,7 +26858,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -27114,7 +26890,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -27146,7 +26922,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -27178,7 +26954,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -27210,7 +26986,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -27242,7 +27018,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -27466,7 +27242,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -27498,7 +27274,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -27530,7 +27306,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -27562,7 +27338,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -27594,7 +27370,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -27626,7 +27402,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -27658,7 +27434,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -30346,7 +30122,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -30378,7 +30154,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -30410,7 +30186,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -30442,7 +30218,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -30474,7 +30250,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -30506,7 +30282,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -30538,7 +30314,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -31786,7 +31562,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -31818,39 +31594,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "6517_45А",
-      "price": 13806,
-      "old_price": 24850.8,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -31882,7 +31626,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -31914,7 +31658,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -31946,7 +31690,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -31978,7 +31722,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -32010,7 +31754,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -32426,7 +32170,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -32458,7 +32202,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -32490,7 +32234,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -32522,7 +32266,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -32554,7 +32298,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -32586,7 +32330,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -32618,7 +32362,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -32650,7 +32394,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -37642,7 +37386,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -37674,7 +37418,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -37706,7 +37450,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -37738,7 +37482,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -37770,7 +37514,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -37802,7 +37546,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -37834,7 +37578,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -37866,7 +37610,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -40394,7 +40138,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -40426,7 +40170,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -40458,7 +40202,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -40490,7 +40234,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -40522,7 +40266,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -40554,7 +40298,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -40586,7 +40330,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -40618,7 +40362,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "95",
+          "id": "32",
           "stock": 10
         }
       ],
@@ -51267,38 +51011,6 @@
       "manufacture": null
     },
     {
-      "code": "219668603czА",
-      "price": 81511,
-      "old_price": 146719.8,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "221314703czА",
       "price": 66211,
       "old_price": 119179.8,
@@ -51366,102 +51078,6 @@
       "code": "221313003czА",
       "price": 41511,
       "old_price": 74719.8,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "221113603-4 mА",
-      "price": 89411,
-      "old_price": 160939.8,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "214044301-14А",
-      "price": 67911,
-      "old_price": 122239.8,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "219672303bА",
-      "price": 13211,
-      "old_price": 23779.8,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -53478,38 +53094,6 @@
       "code": "2208754А",
       "price": 2811,
       "old_price": 5059.8,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "221613101czА",
-      "price": 77211,
-      "old_price": 138979.8,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -55683,38 +55267,6 @@
       "manufacture": null
     },
     {
-      "code": "6518_45А",
-      "price": 13503,
-      "old_price": 24305.4,
-      "availability": true,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "2207832А",
       "price": 3103,
       "old_price": 5585.4,
@@ -56135,11 +55687,11 @@
       "price": 4003,
       "old_price": 7205.4,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
           "id": "95",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -57027,38 +56579,6 @@
       "manufacture": null
     },
     {
-      "code": "217844602",
-      "price": 18103,
-      "old_price": 32585.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "218494201",
       "price": 35903,
       "old_price": 64625.4,
@@ -57155,38 +56675,6 @@
       "manufacture": null
     },
     {
-      "code": "219806201",
-      "price": 14003,
-      "old_price": 25205.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "217589601",
       "price": 20403,
       "old_price": 36725.4,
@@ -57222,38 +56710,6 @@
       "code": "221226303",
       "price": 15603,
       "old_price": 28085.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "221171601",
-      "price": 19203,
-      "old_price": 34565.4,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -58755,38 +58211,6 @@
       "manufacture": null
     },
     {
-      "code": "2214823А",
-      "price": 2003,
-      "old_price": 3605.4,
-      "availability": true,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "2214809А",
       "price": 2003,
       "old_price": 3605.4,
@@ -59335,11 +58759,11 @@
       "price": 12903,
       "old_price": 23225.4,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
           "id": "95",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -59555,201 +58979,9 @@
       "manufacture": null
     },
     {
-      "code": "213415203А",
-      "price": 19703,
-      "old_price": 35465.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "221498401А",
-      "price": 19303,
-      "old_price": 34745.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "213415202А",
-      "price": 21103,
-      "old_price": 37985.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "217692303А",
       "price": 9603,
       "old_price": 17285.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "213221903А",
-      "price": 15503,
-      "old_price": 27905.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "214013901А",
-      "price": 14203,
-      "old_price": 25565.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "213340701А",
-      "price": 23803,
-      "old_price": 42845.4,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -59814,38 +59046,6 @@
       "code": "K0059червоний_білий0060А",
       "price": 7003,
       "old_price": 12605.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "212678203А",
-      "price": 14803,
-      "old_price": 26645.4,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -59971,73 +59171,9 @@
       "manufacture": null
     },
     {
-      "code": "219171104А",
-      "price": 19303,
-      "old_price": 34745.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "217382301А",
       "price": 20103,
       "old_price": 36185.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "214184602А",
-      "price": 134803,
-      "old_price": 242645.4,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -60134,70 +59270,6 @@
       "code": "212039101А",
       "price": 66503,
       "old_price": 119705.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "214728204А",
-      "price": 19503,
-      "old_price": 35105.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "210142001А",
-      "price": 19703,
-      "old_price": 35465.4,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -60419,166 +59491,6 @@
       "manufacture": null
     },
     {
-      "code": "213391901А",
-      "price": 12403,
-      "old_price": 22325.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "221169302А",
-      "price": 19203,
-      "old_price": 34565.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "221164801czА",
-      "price": 13103,
-      "old_price": 23585.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "221169301А",
-      "price": 19003,
-      "old_price": 34205.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "217513101А",
-      "price": 19903,
-      "old_price": 35825.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "214886903w-10А",
       "price": 28103,
       "old_price": 50585.4,
@@ -60614,38 +59526,6 @@
       "code": "214886901g-10А",
       "price": 31403,
       "old_price": 56525.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "215426601wА",
-      "price": 57003,
-      "old_price": 102605.4,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -71877,7 +70757,7 @@
     {
       "code": "КК2Ф/378-17",
       "price": 3314,
-      "old_price": 3430,
+      "old_price": 5965.2,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -72997,7 +71877,7 @@
     {
       "code": "КК2Ф/398-17,5",
       "price": 3825,
-      "old_price": 6885,
+      "old_price": 3430,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -74019,38 +72899,6 @@
       "manufacture": null
     },
     {
-      "code": "208733502",
-      "price": 11242,
-      "old_price": 20235.6,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "212724601 g-10",
       "price": 17911,
       "old_price": 32239.8,
@@ -74307,38 +73155,6 @@
       "manufacture": null
     },
     {
-      "code": "213393301 g-10",
-      "price": 33858,
-      "old_price": 60944.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "C0016white0260",
       "price": 19001,
       "old_price": 34201.8,
@@ -74374,38 +73190,6 @@
       "code": "C0025white0140",
       "price": 20910,
       "old_price": 37638,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "213744302b",
-      "price": 36556,
-      "old_price": 65800.8,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -74691,70 +73475,6 @@
       "manufacture": null
     },
     {
-      "code": "221190704",
-      "price": 51737,
-      "old_price": 93126.6,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "214476204bx0.3",
-      "price": 17537,
-      "old_price": 31566.6,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "205250003",
       "price": 13354,
       "old_price": 24037.2,
@@ -74787,201 +73507,9 @@
       "manufacture": null
     },
     {
-      "code": "213834101",
-      "price": 8136,
-      "old_price": 14644.8,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "218546801",
-      "price": 12958,
-      "old_price": 23324.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "216708202b",
-      "price": 25508,
-      "old_price": 45914.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "2066224",
-      "price": 14119,
-      "old_price": 25414.2,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "221500401",
-      "price": 17188,
-      "old_price": 30938.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "221663601",
       "price": 21840,
       "old_price": 39312,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "212696601 g-10",
-      "price": 69434,
-      "old_price": 124981.2,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -75075,38 +73603,6 @@
       "manufacture": null
     },
     {
-      "code": "2216650043cz",
-      "price": 40052,
-      "old_price": 72093.6,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "214240902-2",
       "price": 14206,
       "old_price": 25570.8,
@@ -75139,137 +73635,9 @@
       "manufacture": null
     },
     {
-      "code": "206622402",
-      "price": 14381,
-      "old_price": 25885.8,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "2053378-3",
-      "price": 9310,
-      "old_price": 16758,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "214998901-16",
-      "price": 42882,
-      "old_price": 77187.6,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "2093275",
       "price": 11373,
       "old_price": 20471.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "214239301",
-      "price": 6780,
-      "old_price": 12204,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -75366,102 +73734,6 @@
       "code": "218042501",
       "price": 4201,
       "old_price": 7561.8,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "220158802",
-      "price": 22269,
-      "old_price": 40084.2,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "2201588021",
-      "price": 22535,
-      "old_price": 40563,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "2201588022",
-      "price": 23605,
-      "old_price": 42489,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -76131,70 +74403,6 @@
       "manufacture": null
     },
     {
-      "code": "214887601",
-      "price": 28518,
-      "old_price": 51332.4,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "2148876011",
-      "price": 29790,
-      "old_price": 53622,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "2159384043",
       "price": 93937,
       "old_price": 169086.6,
@@ -76227,137 +74435,9 @@
       "manufacture": null
     },
     {
-      "code": "219684603",
-      "price": 98427,
-      "old_price": 177168.6,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "2168287041",
-      "price": 66301,
-      "old_price": 119341.8,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "219541201",
       "price": 10999,
       "old_price": 19798.2,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "218548203",
-      "price": 27190,
-      "old_price": 48942,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "217211601",
-      "price": 104421,
-      "old_price": 187957.8,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -76614,38 +74694,6 @@
       "code": "217852103cz",
       "price": 32099,
       "old_price": 57778.2,
-      "availability": true,
-      "stock": 10,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 10
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "217384701",
-      "price": 22761,
-      "old_price": 40969.8,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -78883,38 +76931,6 @@
       "manufacture": null
     },
     {
-      "code": "1226/1-5,0 Ag",
-      "price": 7700,
-      "old_price": 13860,
-      "availability": true,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "95",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "1226-5,0 Ag",
       "price": 6700,
       "old_price": 12060,
@@ -79717,7 +77733,7 @@
     {
       "code": "10793А2",
       "price": 2190,
-      "old_price": 0,
+      "old_price": 3942,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -79749,7 +77765,7 @@
     {
       "code": "10793А3",
       "price": 2190,
-      "old_price": 0,
+      "old_price": 3942,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -79781,7 +77797,7 @@
     {
       "code": "70888sА",
       "price": 1199,
-      "old_price": 0,
+      "old_price": 2158.2,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -79813,7 +77829,7 @@
     {
       "code": "70903А",
       "price": 1780,
-      "old_price": 0,
+      "old_price": 3204,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -79845,7 +77861,7 @@
     {
       "code": "20916А",
       "price": 1090,
-      "old_price": 0,
+      "old_price": 1962,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -79877,7 +77893,7 @@
     {
       "code": "20927А",
       "price": 1250,
-      "old_price": 0,
+      "old_price": 2250,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -79909,7 +77925,7 @@
     {
       "code": "It5299рА",
       "price": 1950,
-      "old_price": 0,
+      "old_price": 3510,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -79941,7 +77957,7 @@
     {
       "code": "It5293рА",
       "price": 1199,
-      "old_price": 0,
+      "old_price": 2158.2,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -79973,7 +77989,7 @@
     {
       "code": "It5293рА1",
       "price": 1199,
-      "old_price": 0,
+      "old_price": 2158.2,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -80005,7 +78021,7 @@
     {
       "code": "It5291рА",
       "price": 1900,
-      "old_price": 0,
+      "old_price": 3420,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -80037,7 +78053,7 @@
     {
       "code": "It5291рА1",
       "price": 1900,
-      "old_price": 0,
+      "old_price": 3420,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -80069,7 +78085,7 @@
     {
       "code": "It5291рА2",
       "price": 1900,
-      "old_price": 0,
+      "old_price": 3420,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -80101,7 +78117,7 @@
     {
       "code": "it5276рА",
       "price": 1200,
-      "old_price": 0,
+      "old_price": 2160,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -80133,7 +78149,7 @@
     {
       "code": "it5276рА1",
       "price": 1200,
-      "old_price": 0,
+      "old_price": 2160,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -80165,7 +78181,7 @@
     {
       "code": "it5276рА2",
       "price": 1200,
-      "old_price": 0,
+      "old_price": 2160,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -80197,7 +78213,7 @@
     {
       "code": "it5276рА3",
       "price": 1200,
-      "old_price": 0,
+      "old_price": 2160,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -80229,7 +78245,7 @@
     {
       "code": "It5273рА",
       "price": 1400,
-      "old_price": 0,
+      "old_price": 2520,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -80261,7 +78277,7 @@
     {
       "code": "It5268рА",
       "price": 1800,
-      "old_price": 0,
+      "old_price": 3240,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -80293,7 +78309,7 @@
     {
       "code": "It5268рА1",
       "price": 1800,
-      "old_price": 0,
+      "old_price": 3240,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -80325,7 +78341,7 @@
     {
       "code": "It5268рА2",
       "price": 1800,
-      "old_price": 0,
+      "old_price": 3240,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -80357,7 +78373,7 @@
     {
       "code": "It5268рА3",
       "price": 1800,
-      "old_price": 0,
+      "old_price": 3240,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -80389,7 +78405,7 @@
     {
       "code": "1060 AgА",
       "price": 2250,
-      "old_price": 0,
+      "old_price": 4050,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -80421,7 +78437,7 @@
     {
       "code": "1167 AgА",
       "price": 1898,
-      "old_price": 0,
+      "old_price": 3416.4,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -80453,7 +78469,7 @@
     {
       "code": "1256 Ag",
       "price": 2654,
-      "old_price": 0,
+      "old_price": 4777.2,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -80485,7 +78501,7 @@
     {
       "code": "1044 Ag",
       "price": 5370,
-      "old_price": 0,
+      "old_price": 9666,
       "availability": true,
       "stock": 10,
       "warehouses": [
@@ -80515,46 +78531,14 @@
       "manufacture": null
     },
     {
-      "code": "1240 Ag",
-      "price": 2990,
-      "old_price": 0,
-      "availability": true,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "32",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "1224А",
       "price": 2290,
-      "old_price": 0,
+      "old_price": 4122,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -80581,12 +78565,12 @@
     {
       "code": "1214 Ag",
       "price": 2590,
-      "old_price": 0,
+      "old_price": 4662,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -80613,12 +78597,12 @@
     {
       "code": "1123мА",
       "price": 2130,
-      "old_price": 0,
+      "old_price": 3834,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -80645,12 +78629,12 @@
     {
       "code": "0775ем Ag",
       "price": 1758,
-      "old_price": 0,
+      "old_price": 3164.4,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -80677,12 +78661,12 @@
     {
       "code": "20865zA+39168zA",
       "price": 6256,
-      "old_price": 0,
+      "old_price": 11260.8,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -80709,12 +78693,12 @@
     {
       "code": "10451А+20845А",
       "price": 4082,
-      "old_price": 0,
+      "old_price": 7347.6,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -80741,12 +78725,12 @@
     {
       "code": "10451А+20845А1",
       "price": 4082,
-      "old_price": 0,
+      "old_price": 7347.6,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -80773,12 +78757,12 @@
     {
       "code": "10451А+20845А2",
       "price": 4082,
-      "old_price": 0,
+      "old_price": 7347.6,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -80805,12 +78789,12 @@
     {
       "code": "10451А+20845А3",
       "price": 4082,
-      "old_price": 0,
+      "old_price": 7347.6,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -80837,12 +78821,12 @@
     {
       "code": "10451А+20845А4",
       "price": 4082,
-      "old_price": 0,
+      "old_price": 7347.6,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -80869,12 +78853,12 @@
     {
       "code": "10451А+20845А5",
       "price": 4082,
-      "old_price": 0,
+      "old_price": 7347.6,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -80901,13 +78885,13 @@
     {
       "code": "10451А+20845А6",
       "price": 4082,
-      "old_price": 0,
+      "old_price": 7347.6,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
-          "id": "32",
-          "stock": 10
+          "id": "95",
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -80933,12 +78917,12 @@
     {
       "code": "39154А+20846А",
       "price": 2837,
-      "old_price": 0,
+      "old_price": 5106.6,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -80965,12 +78949,12 @@
     {
       "code": "39154А+10745А+20846А",
       "price": 4399,
-      "old_price": 0,
+      "old_price": 7918.2,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -80997,12 +78981,12 @@
     {
       "code": "39154А+10745А+20846А3",
       "price": 4399,
-      "old_price": 0,
+      "old_price": 7918.2,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81029,12 +79013,12 @@
     {
       "code": "39154А+10745А+20846А1",
       "price": 4399,
-      "old_price": 0,
+      "old_price": 7918.2,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81061,12 +79045,12 @@
     {
       "code": "39154А+10745А+20846А2",
       "price": 4399,
-      "old_price": 0,
+      "old_price": 7918.2,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81093,12 +79077,12 @@
     {
       "code": "10555chrА+6148_50chА",
       "price": 5147,
-      "old_price": 0,
+      "old_price": 9264.6,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81125,12 +79109,12 @@
     {
       "code": "10555chrА+6148_50chА1",
       "price": 5147,
-      "old_price": 0,
+      "old_price": 9264.6,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81157,12 +79141,12 @@
     {
       "code": "10555chrА+6148_50chА2",
       "price": 5147,
-      "old_price": 0,
+      "old_price": 9264.6,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81189,12 +79173,12 @@
     {
       "code": "10555chrА+6148_50chА3",
       "price": 5147,
-      "old_price": 0,
+      "old_price": 9264.6,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81221,12 +79205,12 @@
     {
       "code": "10555chrА+6148_50chА4",
       "price": 5147,
-      "old_price": 0,
+      "old_price": 9264.6,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81253,12 +79237,12 @@
     {
       "code": "10555chrА+20555chrА+6148_50chА",
       "price": 7114,
-      "old_price": 0,
+      "old_price": 12805.2,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81285,12 +79269,12 @@
     {
       "code": "10555chrА+20555chrА+6148_50chА1",
       "price": 7114,
-      "old_price": 0,
+      "old_price": 12805.2,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81317,12 +79301,12 @@
     {
       "code": "10555chrА+20555chrА+6148_50chА2",
       "price": 7114,
-      "old_price": 0,
+      "old_price": 12805.2,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81349,12 +79333,12 @@
     {
       "code": "10555chrА+20555chrА+6148_50chА3",
       "price": 7114,
-      "old_price": 0,
+      "old_price": 12805.2,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81381,12 +79365,12 @@
     {
       "code": "10555chrА+20555chrА+6148_50chА4",
       "price": 7114,
-      "old_price": 0,
+      "old_price": 12805.2,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81413,12 +79397,12 @@
     {
       "code": "20560А+39118А",
       "price": 5024,
-      "old_price": 0,
+      "old_price": 9043.2,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81445,12 +79429,12 @@
     {
       "code": "10745А+20794А",
       "price": 3903,
-      "old_price": 0,
+      "old_price": 7025.4,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81477,12 +79461,12 @@
     {
       "code": "10745А+20794А1",
       "price": 3903,
-      "old_price": 0,
+      "old_price": 7025.4,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81509,12 +79493,12 @@
     {
       "code": "10745А+20794А2",
       "price": 3903,
-      "old_price": 0,
+      "old_price": 7025.4,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81541,12 +79525,12 @@
     {
       "code": "10745А+20794А3",
       "price": 3903,
-      "old_price": 0,
+      "old_price": 7025.4,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81573,12 +79557,12 @@
     {
       "code": "39137А+10745А+20794А",
       "price": 4995,
-      "old_price": 0,
+      "old_price": 8991,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81605,12 +79589,12 @@
     {
       "code": "39137А+10745А+20794А1",
       "price": 4995,
-      "old_price": 0,
+      "old_price": 8991,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81637,12 +79621,12 @@
     {
       "code": "39137А+10745А+20794А2",
       "price": 4995,
-      "old_price": 0,
+      "old_price": 8991,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81669,12 +79653,12 @@
     {
       "code": "39137А+10745А+20794А3",
       "price": 4995,
-      "old_price": 0,
+      "old_price": 8991,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81701,12 +79685,12 @@
     {
       "code": "2900А+10722А",
       "price": 2977,
-      "old_price": 0,
+      "old_price": 5358.6,
       "availability": true,
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81738,7 +79722,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81770,7 +79754,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81802,7 +79786,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81834,7 +79818,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81866,7 +79850,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81898,7 +79882,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81930,7 +79914,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81962,7 +79946,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -81994,7 +79978,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -82026,7 +80010,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -82058,7 +80042,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -82090,7 +80074,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -82122,7 +80106,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -82154,7 +80138,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -82186,7 +80170,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -82218,7 +80202,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -82250,7 +80234,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -82282,7 +80266,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -82314,7 +80298,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -82346,7 +80330,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -82378,7 +80362,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -82410,7 +80394,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -82442,7 +80426,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -82474,7 +80458,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -82506,7 +80490,7 @@
       "stock": 10,
       "warehouses": [
         {
-          "id": "32",
+          "id": "95",
           "stock": 10
         }
       ],
@@ -82535,11 +80519,11 @@
       "price": 2143,
       "old_price": 0,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
           "id": "32",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -87459,166 +85443,6 @@
       "manufacture": null
     },
     {
-      "code": "20500А+10500А",
-      "price": 3014,
-      "old_price": 0,
-      "availability": true,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "32",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "20500А+10500А1",
-      "price": 3014,
-      "old_price": 0,
-      "availability": true,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "32",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "20500А+10500А2",
-      "price": 3014,
-      "old_price": 0,
-      "availability": true,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "32",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "20500А+10500А3",
-      "price": 3014,
-      "old_price": 0,
-      "availability": true,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "32",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
-      "code": "20500А+10500А4",
-      "price": 3014,
-      "old_price": 0,
-      "availability": true,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "32",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "merchant",
-      "warranty_period": 12,
-      "max_pay_in_parts": 7,
-      "delivery_methods": [
-        {
-          "method": "nova-post:postomat",
-          "price": 0
-        },
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "nova-post:cargo_branch",
-          "price": 0
-        }
-      ],
-      "days_to_dispatch": 2,
-      "manufacture": null
-    },
-    {
       "code": "20696tskА+30096tskА",
       "price": 4167,
       "old_price": 0,
@@ -89639,11 +87463,11 @@
       "price": 2710,
       "old_price": 0,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
           "id": "32",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -89671,11 +87495,11 @@
       "price": 2710,
       "old_price": 0,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
           "id": "32",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -89703,11 +87527,11 @@
       "price": 2710,
       "old_price": 0,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
           "id": "32",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -89735,11 +87559,11 @@
       "price": 2710,
       "old_price": 0,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
           "id": "32",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -89767,11 +87591,11 @@
       "price": 2710,
       "old_price": 0,
       "availability": true,
-      "stock": 10,
+      "stock": 0,
       "warehouses": [
         {
           "id": "32",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "merchant",
@@ -102789,6 +100613,198 @@
     {
       "code": "307-4А8",
       "price": 4635,
+      "old_price": 0,
+      "availability": true,
+      "stock": 10,
+      "warehouses": [
+        {
+          "id": "32",
+          "stock": 10
+        }
+      ],
+      "warranty_type": "merchant",
+      "warranty_period": 12,
+      "max_pay_in_parts": 7,
+      "delivery_methods": [
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        }
+      ],
+      "days_to_dispatch": 2,
+      "manufacture": null
+    },
+    {
+      "code": "214545501",
+      "price": 24725,
+      "old_price": 0,
+      "availability": true,
+      "stock": 10,
+      "warehouses": [
+        {
+          "id": "32",
+          "stock": 10
+        }
+      ],
+      "warranty_type": "merchant",
+      "warranty_period": 12,
+      "max_pay_in_parts": 7,
+      "delivery_methods": [
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        }
+      ],
+      "days_to_dispatch": 2,
+      "manufacture": null
+    },
+    {
+      "code": "214763301",
+      "price": 17237,
+      "old_price": 0,
+      "availability": true,
+      "stock": 10,
+      "warehouses": [
+        {
+          "id": "32",
+          "stock": 10
+        }
+      ],
+      "warranty_type": "merchant",
+      "warranty_period": 12,
+      "max_pay_in_parts": 7,
+      "delivery_methods": [
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        }
+      ],
+      "days_to_dispatch": 2,
+      "manufacture": null
+    },
+    {
+      "code": "210142002",
+      "price": 16884,
+      "old_price": 0,
+      "availability": true,
+      "stock": 10,
+      "warehouses": [
+        {
+          "id": "32",
+          "stock": 10
+        }
+      ],
+      "warranty_type": "merchant",
+      "warranty_period": 12,
+      "max_pay_in_parts": 7,
+      "delivery_methods": [
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        }
+      ],
+      "days_to_dispatch": 2,
+      "manufacture": null
+    },
+    {
+      "code": "2100317",
+      "price": 13572,
+      "old_price": 0,
+      "availability": true,
+      "stock": 10,
+      "warehouses": [
+        {
+          "id": "32",
+          "stock": 10
+        }
+      ],
+      "warranty_type": "merchant",
+      "warranty_period": 12,
+      "max_pay_in_parts": 7,
+      "delivery_methods": [
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        }
+      ],
+      "days_to_dispatch": 2,
+      "manufacture": null
+    },
+    {
+      "code": "2100324",
+      "price": 27081,
+      "old_price": 0,
+      "availability": true,
+      "stock": 10,
+      "warehouses": [
+        {
+          "id": "32",
+          "stock": 10
+        }
+      ],
+      "warranty_type": "merchant",
+      "warranty_period": 12,
+      "max_pay_in_parts": 7,
+      "delivery_methods": [
+        {
+          "method": "nova-post:postomat",
+          "price": 0
+        },
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "nova-post:cargo_branch",
+          "price": 0
+        }
+      ],
+      "days_to_dispatch": 2,
+      "manufacture": null
+    },
+    {
+      "code": "217708101",
+      "price": 25671,
       "old_price": 0,
       "availability": true,
       "stock": 10,
